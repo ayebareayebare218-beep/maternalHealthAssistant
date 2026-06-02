@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Please speak your symptoms in Runyankole"
+        android:textSize="20sp"
+        android:textAlignment="center"
+        android:layout_marginBottom="30dp"
+        android:textStyle="bold"/>
+
+    <!-- This EditText simulates our NLP data capture -->
+    <EditText
+        android:id="@+id/etVoiceCapture"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Capturing voice text..."
+        android:minHeight="48dp"
+        android:focusable="false"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnAnalyze"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:text="Analyze"
+        android:textSize="18sp"/>
+</LinearLayout>
