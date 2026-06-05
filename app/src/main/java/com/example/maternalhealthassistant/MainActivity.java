@@ -1,4 +1,5 @@
 package com.example.maternalhealthassistant;
+
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
@@ -14,10 +15,10 @@ public class MainActivity extends AppCompatActivity {
 
         Button btnStart = findViewById(R.id.btnStart);
 
-        // This is the Intent that navigates between screens
         btnStart.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+                // Navigates from Dashboard to Data Entry
                 Intent intent = new Intent(MainActivity.this, DataEntryActivity.class);
                 startActivity(intent);
             }
